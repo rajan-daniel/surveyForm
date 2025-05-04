@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>eSports Feedback Survey</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+        <h1>eSports Feedback Survey Form</h1>
+        <p>Thank you for your time and effort in our org, its greatly appreciated</p>
+        <p>As a previous member of our org your feedback is valuable, thanks abundantly</p>
+        <form>
+            <fieldset>
+                <label for="name">Name <input id="name" name="name" type="text" placeholder="Enter your name" required /></label>
+                <label for="email">Email <input id="email" name="email" type="text" placeholder="Enter your Email" required /></label>
+            </fieldset>
+
+            <fieldset>
+                <!-- Age selector-->
+                <label for="age">Age (optional) <input id="age" type="number" name="age" min="10" max="120" /></label>
+
+                <!-- Game selector-->
+                <label for="game">Which team did you play for under our org?
+                    <select id="game" name="game">
+                      <option value="">(select one)</option>
+                      <option value="1">Apex Legends</option>
+                      <option value="2">Valorant</option>
+                      <option value="3">Call of Duty</option>
+                      <option value="4">Fortnite</option>
+                      <option value="5">Overwatch 2</option>
+                      <option value="5">Staff</option>
+                    </select>
+                  </label>
+
+                  <!-- Opinion on rejoin-->
+                  <label for="likelyhood">How likely would you rejoin an org like ours?
+                    <label for="definately"><input id="definately" type="radio" name="likelyhood" checked /> Definately</label>
+                    <label for="maybe"><input id="maybe" type="radio" name="likelyhood" /> Maybe</label>
+                    <label for="not sure"><input id="not sure" type="radio" name="likelyhood" /> Not sure</label>
+                  </label>
+
+                <!-- Favorite part of team selector-->
+                <label for="favorite">Which team did you play for under our org?
+                    <select id="favorite" name="favorite">
+                      <option value="">(select one)</option>
+                      <option value="1">Team Members</option>
+                      <option value="2">Scheduling</option>
+                      <option value="3">Coaching & Scrimming</option>
+                      <option value="4">Management</option>
+                      <option value="5">Media</option>
+                      <option value="5">Tournaments</option>
+                      <option value="6">Player Development</option>
+                    </select>
+                  </label>
+
+            </fieldset>
+
+        </form>
+    </body>
+</html>
