@@ -11,26 +11,26 @@
 
 <body>
 
-    <h1>eSports Feedback Survey Form</h1>
-    <p>Thank you for your time and effort in our org, its greatly appreciated</p>
+    <h1 id="title">eSports Feedback Survey Form</h1>
+    <p id="description">Thank you for your time and effort in our org, its greatly appreciated</p>
     <p>As a previous member of our org your feedback is valuable, thanks abundantly</p>
 
-    <form>
+    <form id="survey-form">
 
         <fieldset>
-            <label for="name">Name <input id="name" name="name" type="text" placeholder="Enter your name"
+            <label for="name" id="name-label">Name <input id="name" name="name" type="text" placeholder="Enter your name"
                     required /></label>
-            <label for="email">Email <input id="email" name="email" type="text" placeholder="Enter your Email"
+            <label for="email" id="email-label">Email <input id="email" name="email" type="email" placeholder="Enter your Email"
                     required /></label>
         </fieldset>
 
         <fieldset>
             <!-- Age selector-->
-            <label for="age">Age (optional) <input id="age" type="number" name="age" min="10" max="120" /></label>
+            <label for="age" id="number-label">Age (optional) <input id="number" type="number" name="age" min="10" max="120" placeholder="years" /></label>
 
             <!-- Game selector-->
             <label for="game">Which team did you play for under our org?
-                <select id="game" name="game">
+                <select id="dropdown" name="game">
                     <option value="">(select one)</option>
                     <option value="1">Apex Legends</option>
                     <option value="2">Valorant</option>
@@ -43,10 +43,10 @@
 
             <!-- Opinion on rejoin-->
             <label for="likelyhood">How likely would you rejoin an org like ours?
-                <label for="definately"><input id="definately" type="radio" name="likelyhood" checked />
+                <label for="definately"><input id="definately" type="radio" name="likelyhood" value="Definately" checked />
                     Definately</label>
-                <label for="maybe"><input id="maybe" type="radio" name="likelyhood" /> Maybe</label>
-                <label for="not sure"><input id="not sure" type="radio" name="likelyhood" /> Not sure</label>
+                <label for="maybe"><input id="maybe" type="radio" name="likelyhood" value="Maybe"/> Maybe</label>
+                <label for="not sure"><input id="not sure" type="radio" name="likelyhood" value="Not sure" /> Not sure</label>
             </label>
 
             <!-- Favorite part of team selector-->
@@ -112,11 +112,11 @@
         <fieldset>
             <!-- Comments section -->
             <label for="comments">Any additional comments or suggestions for us?
-                <input type="textbox" id="comments" name="comments" placeholder="Enter your comments here...">
+                <textarea id="textarea" name="textarea" placeholder="Enter your comments here..."></textarea>
             </label>
 
             <!-- Submit Button -->
-            <input type="submit" value="Submit">
+            <input type="submit" value="Submit" id="submit">
         </fieldset>
     </form>
 </body>
